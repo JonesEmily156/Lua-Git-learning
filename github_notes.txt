@@ -1,0 +1,120 @@
+📁 1. Starting a project (NEW PROJECT)
+Create a repo locally:
+mkdir my-project
+cd my-project
+git init
+
+👉 This makes a hidden .git folder = your tracking system
+
+📌 2. Basic workflow (THIS IS 90% OF GIT)
+
+You repeat this cycle forever:
+
+Step 1: check what changed
+git status
+Step 2: stage changes (pick files to save)
+git add .
+
+(or specific file)
+
+git add main.py
+Step 3: commit (save snapshot)
+git commit -m "your message here"
+
+Example:
+
+git commit -m "added player movement"
+
+
+🌐 3. Connect to GitHub (FIRST TIME ONLY)
+Create repo on GitHub website first
+
+Then connect:
+
+git remote add origin https://github.com/USERNAME/REPO.git
+
+Check it:
+
+git remote -v
+
+
+🚀 4. Push code to GitHub (UPLOAD)
+
+First push:
+
+git push -u origin main
+
+After that:
+
+git push
+
+
+📥 5. Pull code (DOWNLOAD updates)
+
+If someone changed repo OR you're on another PC:
+
+git pull
+
+
+🔄 6. Cloning a repo (download project)
+git clone https://github.com/USERNAME/REPO.git
+
+
+🌿 7. Branches (safe experimenting)
+
+Make a new branch:
+
+git branch feature-name
+
+Switch to it:
+
+git checkout feature-name
+
+Or shortcut:
+
+git checkout -b feature-name
+
+Push branch:
+
+git push -u origin feature-name
+
+
+🔀 8. Merge branch back into main
+
+Go back to main:
+
+git checkout main
+
+Merge:
+
+git merge feature-name
+
+
+❌ 9. Undo stuff (VERY IMPORTANT)
+Undo last commit (keep changes)
+git reset --soft HEAD~1
+Undo everything (danger)
+git reset --hard HEAD~1
+Unstage file
+git restore --staged file.py
+🧼 10. Clean mental model
+
+Think of Git like this:
+
+Working directory → your files right now
+Staging area → “ready to save”
+Commit → saved snapshot
+Remote (GitHub) → online backup
+
+Flow:
+
+edit → add → commit → push
+
+
+⚡ 11. SUPER SHORT MEMORY VERSION
+
+If you forget everything, remember this:
+
+git add .
+git commit -m "message"
+git push
